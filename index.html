@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rimer Cadima Fernández - Desarrollador de Software</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Botón de tema -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <!-- Social Media Buttons -->
+    <div class="social-buttons">
+        <a href="https://wa.me/59167431673?text=%C2%A1Hola%2C%20Rimer%20Cadima%21%20He%20visto%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20consultarte%20sobre%3A%0A1.%20%F0%9F%94%A7%20Desarrollo%20de%20Software%20%2F%20App%0A2.%20%F0%9F%8C%90%20Creaci%C3%B3n%20de%20P%C3%A1gina%20Web%0A3.%20%F0%9F%9A%80%20Optimizaci%C3%B3n%20o%20Refactorizaci%C3%B3n%0A4.%20%E2%9D%93%20Otro%20tipo%20de%20consulta%0A%C2%BFEn%20qu%C3%A9%20me%20podr%C3%ADas%20ayudar%3F"
+            target="_blank" class="social-btn whatsapp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp social-icon"></i>
+        </a>
+        <a href="https://www.facebook.com/share/1Css8GYW83/" target="_blank" class="social-btn facebook"
+            aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f social-icon"></i>
+        </a>
+        <a href="https://www.instagram.com/adielcadima?igsh=YW5qNzVtMWttdDJ2" target="_blank"
+            class="social-btn instagram" aria-label="Instagram">
+            <i class="fa-brands fa-instagram social-icon"></i>
+        </a>
+        <a href="https://t.me/+59167431673?text=%C2%A1Hola%2C%20Rimer%20Cadima%21%20He%20visto%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20consultarte%20sobre%3A%0A1.%20%F0%9F%94%A7%20Desarrollo%20de%20Software%20%2F%20App%0A2.%20%F0%9F%8C%90%20Creaci%C3%B3n%20de%20P%C3%A1gina%20Web%0A3.%20%F0%9F%9A%80%20Optimizaci%C3%B3n%20o%20Refactorizaci%C3%B3n%0A4.%20%E2%9D%93%20Otro%20tipo%20de%20consulta%0A%C2%BFEn%20qu%C3%A9%20me%20podr%C3%ADas%20ayudar%3F"
+            target="_blank" class="social-btn telegram" aria-label="Telegram">
+            <i class="fa-brands fa-telegram social-icon"></i>
+        </a>
+        <a href="https://www.tiktok.com/@adiel.cadima?_r=1&_t=ZS-93lEHQYm4I6" target="_blank" class="social-btn tiktok"
+            aria-label="TikTok">
+            <i class="fa-brands fa-tiktok social-icon"></i>
+        </a>
+
+        <!-- Mensajes al pasar el cursor -->
+        <div class="social-names-display">
+            <div class="social-name" data-social="whatsapp">Escríbenos por WhatsApp</div>
+            <div class="social-name" data-social="facebook">Síguenos en Facebook</div>
+            <div class="social-name" data-social="instagram">Síguenos en Instagram</div>
+            <div class="social-name" data-social="telegram">Escríbenos por Telegram</div>
+            <div class="social-name" data-social="tiktok">Síguenos en TikTok</div>
+        </div>
+    </div>
+
+    <!-- Navegación -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="#hero" class="nav-logo">
+                    <img src="images/logo.png" alt="Logo" class="nav-logo-img">
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#hero" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">Habilidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#experience" class="nav-link">Experiencia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="hero-greeting text-line">Hola, mi nombre es</span>
+                        <h1 class="hero-title text-line">Rimer Cadima Fernández</h1>
+                        <p class="hero-subtitle text-line">Ing. En Sistemas Informaticos / Desarrollador de Software
+                        </p>
+                        <p class="hero-description text-line">
+                            Especializado en crear soluciones digitales excepcionales.
+                            Actualmente enfocado en construir aplicaciones web accesibles, escalables y de alto
+                            rendimiento,
+                            con atención a la calidad del código y la experiencia del usuario.
+                        </p>
+                        <div class="hero-buttons text-line">
+                            <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+                            <a href="#contact" class="btn btn-secondary">Contactar</a>
+                        </div>
+
+                    </div>
+                    <div class="hero-avatar">
+                        <div class="avatar-circle">
+                            <img src="images/cadima.jpeg" alt="Avatar">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Sobre mí</h2>
+                <div class="about-content animate-on-scroll">
+                    <div class="about-image">
+                        <img src="images/image.png" alt="Rimer Cadima Fernández" class="about-img">
+                    </div>
+                    <div class="about-text animate-on-scroll">
+                        <p class="text-line">
+                            Soy un apasionado Ingeniero en Sistemas Informaticos con mas de 4 anos de experiencia en
+                            el
+                            desarrollo de software. Mi enfoque principal es crear soluciones tecnologicas que
+                            resuelvan
+                            problemas reales y mejoren la experiencia del usuario.
+                        </p>
+                        <p class="text-line">
+                            He tenido la oportunidad de trabajar en diversos entornos, desde startups hasta empresas
+                            corporativas, lo que me ha permitido desarrollar habilidades tanto tecnicas como de
+                            comunicacion efectiva.
+                        </p>
+                        <p class="text-line">
+                            Actualmente, mi interes se centra en el desarrollo de aplicaciones web modernas,
+                            arquitecturas de microservicios y la implementacion de buenas practicas de desarrollo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Section -->
+        <section id="services" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Servicios</h2>
+                <div class="services-grid animate-on-scroll">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">🌐</div>
+                        <h3>Desarrollo Web</h3>
+                        <p>Creación de sitios web modernos, responsivos y optimizados para SEO. Landing pages,
+                            portafolios y sitios corporativos.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">💻</div>
+                        <h3>Aplicaciones Web</h3>
+                        <p>Sistemas web complejos con React, Vue, Angular. Dashboards, CRMs, ERPs y plataformas
+                            personalizadas.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">📱</div>
+                        <h3>Aplicaciones Móviles</h3>
+                        <p>Apps nativas e híbridas para iOS y Android con React Native, Flutter y tecnologías
+                            multiplataforma.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">🗄️</div>
+                        <h3>Administración de Base de Datos</h3>
+                        <p>Diseño, optimización y mantenimiento de bases de datos SQL y NoSQL. MySQL, PostgreSQL,
+                            MongoDB, Oracle.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">🔗</div>
+                        <h3>Administración de Redes</h3>
+                        <p>Configuración y mantenimiento de redes LAN/WAN. Seguridad de red, firewalls, VPNs y
+                            monitoreo.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">☁️</div>
+                        <h3>Infraestructura y Servidores</h3>
+                        <p>Configuración de servidores Linux/Windows. Cloud computing con AWS, Azure y Google Cloud.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Habilidades</h2>
+                <div class="skills-columns animate-on-scroll">
+                    <!-- Lenguajes de Programación -->
+                    <div class="skill-column animate-on-scroll">
+                        <h3 class="skill-column-title">🔧 Lenguajes</h3>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">TypeScript</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">PHP</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Dart</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks y Librerías -->
+                    <div class="skill-column animate-on-scroll">
+                        <h3 class="skill-column-title">⚡ Frameworks</h3>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Vue.js</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Angular</span>
+                                <span class="skill-percentage">78%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 78%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Flutter</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">React Native</span>
+                                <span class="skill-percentage">72%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 72%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bases de Datos -->
+                    <div class="skill-column animate-on-scroll">
+                        <h3 class="skill-column-title">🗄️ Bases de Datos</h3>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">SQLServer</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Firebase</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">MongoDB</span>
+                                <span class="skill-percentage">65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Proyectos</h2>
+
+                <!-- Project Filters -->
+                <div class="project-filters animate-on-scroll">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="mobile">Móvil</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid animate-on-scroll">
+                    <div class="project-card animate-on-scroll" data-category="mobile">
+                        <div class="project-image">
+                            <div class="project-placeholder">🏠</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Sistema de Hospedaje </h3>
+                            <p>Aplicación móvil para la administración de alquiler de habitaciones con gestión de
+                                propiedades, pagos y comunicación con inquilinos.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">Dart</span>
+                                <span class="tech-tag">Firebase</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-small">Demo</a>
+                                <a href="#" class="btn btn-small btn-outline">Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card animate-on-scroll" data-category="fullstack">
+                        <div class="project-image">
+                            <div class="project-placeholder">📚</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Repositorio Institucional</h3>
+                            <p>Aplicación web completa para gestión de repositorio institucional con control de
+                                documentos, usuarios y permisos de acceso.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-small">Demo</a>
+                                <a href="#" class="btn btn-small btn-outline">Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card animate-on-scroll" data-category="frontend">
+                        <div class="project-image">
+                            <div class="project-placeholder">💊</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Sistema de Farmacia</h3>
+                            <p>Aplicación web que gestiona compras y ventas para farmacia con control de inventario,
+                                facturación y reportes.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-small">Demo</a>
+                                <a href="#" class="btn btn-small btn-outline">Código</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Experiencia Profesional / Freelance</h2>
+                <div class="timeline animate-on-scroll">
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Desarrollador Frontend</h3>
+                            <p class="timeline-company">Freelance / Proyectos Independientes</p>
+                            <p class="timeline-date">2019 - 2022</p>
+                            <p>Interfaces modernas con React, Vue.js y Angular. Aplicaciones responsivas y UX
+                                optimizada.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Desarrollador Backend Full Stack</h3>
+                            <p class="timeline-company">Proyectos Freelance y Consultoría</p>
+                            <p class="timeline-date">2022 - Presente</p>
+                            <p>APIs RESTful, microservicios y bases de datos. Soluciones escalables con Node.js, PHP
+                                y
+                                Python.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Ingeniero en Sistemas Informáticos</h3>
+                            <p class="timeline-company">Formación Académica</p>
+                            <p class="timeline-date">2016 - 2020</p>
+                            <p>Desarrollo de software, algoritmos, estructuras de datos y aplicaciones web/móviles.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Contacto</h2>
+                <div class="contact-header animate-on-scroll">
+                    <p class="contact-subtitle">Desarrollo aplicaciones web y móviles para negocios, emprendedores y
+                        proyectos personales.
+                        Si tienes una idea o necesitas apoyo en el desarrollo de tu solución digital, no dudes en
+                        ponerte en contacto conmigo.</p>
+                </div>
+
+                <!-- Social Media Hub -->
+                <div class="social-hub">
+                    <p class="social-invite">Si necesitas desarrollar un proyecto para tu negocio o emprendimiento,
+                        no
+                        dudes en escribirme:</p>
+
+                    <div class="social-grid">
+                        <a href="https://wa.me/59167431673?text=%C2%A1Hola%2C%20Rimer%20Cadima%21%20He%20visto%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20consultarte%20sobre%3A%0A1.%20%F0%9F%94%A7%20Desarrollo%20de%20Software%20%2F%20App%0A2.%20%F0%9F%8C%90%20Creaci%C3%B3n%20de%20P%C3%A1gina%20Web%0A3.%20%F0%9F%9A%80%20Optimizaci%C3%B3n%20o%20Refactorizaci%C3%B3n%0A4.%20%E2%9D%93%20Otro%20tipo%20de%20consulta%0A%C2%BFEn%20qu%C3%A9%20me%20podr%C3%ADas%20ayudar%3F"
+                            target="_blank" class="social-card whatsapp">
+                            <div class="social-card-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>WhatsApp</h4>
+                            </div>
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1Css8GYW83/" target="_blank"
+                            class="social-card facebook">
+                            <div class="social-card-icon">
+                                <i class="fab fa-facebook-f"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>Facebook</h4>
+                            </div>
+                        </a>
+
+                        <a href="https://www.instagram.com/adielcadima?igsh=YW5qNzVtMWttdDJ2" target="_blank"
+                            class="social-card instagram">
+                            <div class="social-card-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>Instagram</h4>
+                            </div>
+                        </a>
+
+                        <a href="https://t.me/+59167431673?text=%C2%A1Hola%2C%20Rimer%20Cadima%21%20He%20visto%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20consultarte%20sobre%3A%0A1.%20%F0%9F%94%A7%20Desarrollo%20de%20Software%20%2F%20App%0A2.%20%F0%9F%8C%90%20Creaci%C3%B3n%20de%20P%C3%A1gina%20Web%0A3.%20%F0%9F%9A%80%20Optimizaci%C3%B3n%20o%20Refactorizaci%C3%B3n%0A4.%20%E2%9D%93%20Otro%20tipo%20de%20consulta%0A%C2%BFEn%20qu%C3%A9%20me%20podr%C3%ADas%20ayudar%3F"
+                            target="_blank" class="social-card telegram">
+                            <div class="social-card-icon">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>Telegram</h4>
+                            </div>
+                        </a>
+
+                        <a href="https://www.tiktok.com/@adiel.cadima?_r=1&_t=ZS-93lEHQYm4I6" target="_blank"
+                            class="social-card tiktok">
+                            <div class="social-card-icon">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>TikTok</h4>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/rimercadima" target="_blank" class="social-card linkedin">
+                            <div class="social-card-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>LinkedIn</h4>
+                            </div>
+                        </a>
+
+
+
+                        <a href="https://www.twitch.tv/rimercadima" target="_blank" class="social-card twitch">
+                            <div class="social-card-icon">
+                                <i class="fab fa-twitch"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>Twitch</h4>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/rimercadima" target="_blank" class="social-card github">
+                            <div class="social-card-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="social-card-content">
+                                <h4>GitHub</h4>
+                            </div>
+                        </a>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Rimer Cadima Fernández. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
